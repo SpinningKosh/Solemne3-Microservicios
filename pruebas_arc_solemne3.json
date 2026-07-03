@@ -1,0 +1,214 @@
+{
+  "version": "17.0.0",
+  "kind": "ARC#export",
+  "createdAt": "2026-07-02T22:52:00.000Z",
+  "requests": [
+    {
+      "_id": "req-m2-findall",
+      "url": "http://localhost:8082/api/microservicio2/Producto/findAll",
+      "method": "GET",
+      "headers": "",
+      "payload": "",
+      "name": "M2 - Producto - findAll",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-m2-findbyid",
+      "url": "http://localhost:8082/api/microservicio2/Producto/findById/1",
+      "method": "GET",
+      "headers": "",
+      "payload": "",
+      "name": "M2 - Producto - findById",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-m2-create-ok",
+      "url": "http://localhost:8082/api/microservicio2/Producto/create",
+      "method": "POST",
+      "headers": "Content-Type: application/json",
+      "payload": "{\n  \"nombre\": \"Teclado Mecánico RGB\",\n  \"descripcion\": \"Teclado mecánico con switches blue y retroiluminación RGB\",\n  \"precio\": 89990.0,\n  \"stock\": 30,\n  \"idCategoria\": 1\n}",
+      "name": "M2 - Producto - create (Exitoso)",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-m2-create-fail",
+      "url": "http://localhost:8082/api/microservicio2/Producto/create",
+      "method": "POST",
+      "headers": "Content-Type: application/json",
+      "payload": "{\n  \"nombre\": \"Monitor Fallido\",\n  \"descripcion\": \"Intento con categoria inexistente\",\n  \"precio\": 250000.0,\n  \"stock\": 5,\n  \"idCategoria\": 999\n}",
+      "name": "M2 - Producto - create (Fallido - Categoria Inexistente)",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-m2-update-ok",
+      "url": "http://localhost:8082/api/microservicio2/Producto/update/1",
+      "method": "PUT",
+      "headers": "Content-Type: application/json",
+      "payload": "{\n  \"nombre\": \"Mouse Inalámbrico Editado\",\n  \"descripcion\": \"Mouse inalámbrico ergonómico actualizado\",\n  \"precio\": 34990.0,\n  \"stock\": 45,\n  \"idCategoria\": 2\n}",
+      "name": "M2 - Producto - update (Exitoso)",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-m2-update-fail",
+      "url": "http://localhost:8082/api/microservicio2/Producto/update/999",
+      "method": "PUT",
+      "headers": "Content-Type: application/json",
+      "payload": "{\n  \"nombre\": \"Audífonos Fallido\",\n  \"descripcion\": \"ID de producto inexistente\",\n  \"precio\": 59990.0,\n  \"stock\": 10,\n  \"idCategoria\": 1\n}",
+      "name": "M2 - Producto - update (Fallido - ID Inexistente)",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-m2-delete-ok",
+      "url": "http://localhost:8082/api/microservicio2/Producto/delete/2",
+      "method": "DELETE",
+      "headers": "",
+      "payload": "",
+      "name": "M2 - Producto - delete (Exitoso)",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-m2-delete-fail",
+      "url": "http://localhost:8082/api/microservicio2/Producto/delete/999",
+      "method": "DELETE",
+      "headers": "",
+      "payload": "",
+      "name": "M2 - Producto - delete (Fallido - ID Inexistente)",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-bff-cat-findall",
+      "url": "http://localhost:8080/api/bff/microservicio1/Categoria/findAll",
+      "method": "GET",
+      "headers": "",
+      "payload": "",
+      "name": "Gateway/BFF - Categoria - findAll",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-bff-cat-findbyid",
+      "url": "http://localhost:8080/api/bff/microservicio1/Categoria/findById/1",
+      "method": "GET",
+      "headers": "",
+      "payload": "",
+      "name": "Gateway/BFF - Categoria - findById",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-bff-cat-create",
+      "url": "http://localhost:8080/api/bff/microservicio1/Categoria/create",
+      "method": "POST",
+      "headers": "Content-Type: application/json",
+      "payload": "{\n  \"nombre\": \"Almacenamiento\",\n  \"descripcion\": \"Discos duros, SSD y unidades flash\"\n}",
+      "name": "Gateway/BFF - Categoria - create",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-bff-cat-update",
+      "url": "http://localhost:8080/api/bff/microservicio1/Categoria/update/1",
+      "method": "PUT",
+      "headers": "Content-Type: application/json",
+      "payload": "{\n  \"nombre\": \"Periféricos Gaming\",\n  \"descripcion\": \"Categoría actualizada desde el BFF\"\n}",
+      "name": "Gateway/BFF - Categoria - update",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-bff-cat-delete",
+      "url": "http://localhost:8080/api/bff/microservicio1/Categoria/delete/1",
+      "method": "DELETE",
+      "headers": "",
+      "payload": "",
+      "name": "Gateway/BFF - Categoria - delete",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-bff-prod-findall",
+      "url": "http://localhost:8080/api/bff/microservicio2/Producto/findAll",
+      "method": "GET",
+      "headers": "",
+      "payload": "",
+      "name": "Gateway/BFF - Producto - findAll",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-bff-prod-create",
+      "url": "http://localhost:8080/api/bff/microservicio2/Producto/create",
+      "method": "POST",
+      "headers": "Content-Type: application/json",
+      "payload": "{\n  \"nombre\": \"Webcam Full HD\",\n  \"descripcion\": \"Webcam 1080p con micrófono integrado\",\n  \"precio\": 49990.0,\n  \"stock\": 20,\n  \"idCategoria\": 2\n}",
+      "name": "Gateway/BFF - Producto - create",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-ext-findall",
+      "url": "http://localhost:8080/api/bff/external/rickandmorty/findAll",
+      "method": "GET",
+      "headers": "",
+      "payload": "",
+      "name": "BFF/Ext - Personajes - findAll",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-ext-findbyid",
+      "url": "http://localhost:8080/api/bff/external/rickandmorty/findById/1",
+      "method": "GET",
+      "headers": "",
+      "payload": "",
+      "name": "BFF/Ext - Personaje - findById (Rick Sanchez)",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    },
+    {
+      "_id": "req-ext-findbyfecha",
+      "url": "http://localhost:8080/api/bff/external/rickandmorty/findByEpisodio/1",
+      "method": "GET",
+      "headers": "",
+      "payload": "",
+      "name": "BFF/Ext - Episodio - findByEpisodio (Piloto)",
+      "type": "saved",
+      "projects": ["proj-solemne3"]
+    }
+  ],
+  "projects": [
+    {
+      "_id": "proj-solemne3",
+      "name": "Solemne 3 Microservicios",
+      "description": "Pruebas de la arquitectura de microservicios",
+      "requests": [
+        "req-m2-findall",
+        "req-m2-findbyid",
+        "req-m2-create-ok",
+        "req-m2-create-fail",
+        "req-m2-update-ok",
+        "req-m2-update-fail",
+        "req-m2-delete-ok",
+        "req-m2-delete-fail",
+        "req-bff-cat-findall",
+        "req-bff-cat-findbyid",
+        "req-bff-cat-create",
+        "req-bff-cat-update",
+        "req-bff-cat-delete",
+        "req-bff-prod-findall",
+        "req-bff-prod-create",
+        "req-ext-findall",
+        "req-ext-findbyid",
+        "req-ext-findbyfecha"
+      ]
+    }
+  ]
+}
